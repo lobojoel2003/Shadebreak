@@ -1,6 +1,6 @@
 # Runtime dependencies, pinned for reproducible builds.
 # Dependabot opens a pull request when any of these has a new release.
-Django==5.2.19
+Django==5.2.20
 celery[redis]==5.7.0
 dj-database-url==3.1.2
 django-htmx==1.29.0
