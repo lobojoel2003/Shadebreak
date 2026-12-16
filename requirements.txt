@@ -6,7 +6,7 @@ dj-database-url==3.1.2
 django-htmx==1.29.0
 gunicorn==27.0.1
 numpy==2.5.5
-psycopg[binary]==3.3.9
+psycopg[binary]==3.3.10
 redis==8.1.0
 requests==2.34.2
 thermofeel==2.3.0
